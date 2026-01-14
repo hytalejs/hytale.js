@@ -1,7 +1,7 @@
 {
   "name": "hytale.js",
   "description": "Unofficial JavaScript library for interacting with Hytale-related APIs and tooling (planned).",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
